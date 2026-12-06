@@ -1,0 +1,22 @@
+### Login OK
+POST http://127.0.0.1:8000/api/auth/login/
+Content-Type: application/json
+
+{"username": "USUARIO", "password": "CLAVE"}
+
+### Login fail
+POST http://127.0.0.1:8000/api/auth/login/
+Content-Type: application/json
+
+{"username": "USUARIO", "password": "incorrecta"}
+
+### My orders (needs token)
+GET http://127.0.0.1:8000/api/orders/
+Authorization: Token TU_TOKEN
+
+### Create order
+POST http://127.0.0.1:8000/api/orders/
+Authorization: Token TU_TOKEN
+Content-Type: application/json
+
+{"items": [{"product": 1, "quantity": 1}]}
